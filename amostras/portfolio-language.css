@@ -1,0 +1,70 @@
+/* Shared language control for portfolio samples. */
+.mww-portfolio-language {
+  position: fixed !important;
+  top: max(12px, env(safe-area-inset-top)) !important;
+  right: max(12px, env(safe-area-inset-right)) !important;
+  bottom: auto !important;
+  left: auto !important;
+  z-index: 99999 !important;
+  display: inline-flex !important;
+  align-items: center;
+  gap: 7px;
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: min(94vw, 245px);
+  margin: 0 !important;
+  padding: 6px 8px;
+  border: 1px solid rgba(255, 255, 255, .25);
+  border-radius: 999px;
+  background: rgba(16, 17, 21, .88);
+  color: #fff;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, .22);
+  font: 600 12px/1.2 Inter, system-ui, sans-serif;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.mww-portfolio-language .mww-portfolio-language-icon {
+  flex: 0 0 auto;
+  color: #b9ddff;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.mww-portfolio-language select {
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: 190px;
+  margin: 0 !important;
+  padding: 2px 20px 2px 0 !important;
+  border: 0 !important;
+  outline: 0 !important;
+  background: transparent !important;
+  color: inherit !important;
+  font: inherit !important;
+  cursor: pointer;
+}
+
+.mww-portfolio-language select option {
+  background: #15171d;
+  color: #fff;
+}
+
+.mww-portfolio-language select:focus-visible {
+  outline: 2px solid #b9ddff !important;
+  outline-offset: 3px !important;
+  border-radius: 4px;
+}
+
+@media (max-width: 640px) {
+  .mww-portfolio-language {
+    top: max(8px, env(safe-area-inset-top)) !important;
+    right: max(8px, env(safe-area-inset-right)) !important;
+    padding: 6px 7px;
+    font-size: 11px;
+  }
+
+  .mww-portfolio-language select {
+    max-width: 132px;
+  }
+}

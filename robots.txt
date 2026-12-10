@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://libnirng.github.io/helios-solar-control/sitemap.xml
